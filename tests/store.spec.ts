@@ -37,3 +37,31 @@ test("catalog API", async ({ request }) => {
     expect.objectContaining(product),
   );
 });
+
+test("guest cart keeps quantity and total after reload", async ({
+  shop,
+  page,
+}) => {
+  await shop.add(3);
+  await page.reload({ waitUntil: "domcontentloaded" });
+  const row = page.locator("#product-" + product.id);
+  await expect(row).toContainText(product.name);
+  await expect(row.locator(".cart_quantity button")).toHaveText("3");
+  await expect(row.locator(".cart_price p")).toHaveText(product.price);
+  await expect(row.locator(".cart_total_price")).toHaveText("Rs. 1500");
+});
+
+test("removing the last item leaves the cart empty after reload", async ({
+  shop,
+  page,
+}) => {
+  await shop.add(1);
+  const row = page.locator("#product-" + product.id);
+  await row.locator(".cart_quantity_delete").click();
+  const empty = page.getByText("Cart is empty!", { exact: true });
+  await expect(empty).toBeVisible();
+  await page.reload({ waitUntil: "domcontentloaded" });
+  await expect(empty).toBeVisible();
+  await expect(row).toHaveCount(0);
+  await expect(page.locator(".check_out")).not.toBeVisible();
+});

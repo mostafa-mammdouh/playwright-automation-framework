@@ -13,14 +13,14 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps
       - run: npm test
+        env:
+          DEMO_EMAIL: ${{ secrets.DEMO_EMAIL }}
+          DEMO_PASSWORD: ${{ secrets.DEMO_PASSWORD }}
+      - name: Export only test names, browser, status and duration
+        if: always()
+        run: node ci-summary.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: evidence
-          path: |
-            allure-results
-            playwright-report
-            run.json
-            overview.png
-            target/order.png
-            target/surefire-reports/*.txt
+          name: storefront
+          path: checks.json

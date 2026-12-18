@@ -1,12 +1,12 @@
 # Playwright storefront
 
-Search for a product, change its quantity and check the guest checkout gate on Automation Exercise.
+These tests follow a guest from product search to checkout on Automation Exercise. They also verify that a returning customer stays signed in when a new browser context restores their session.
 
 ## Recorded GitHub Actions run
 
-[18 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/playwright-automation-framework/actions/runs/50322581097) on 2026-12-18 UTC. Job duration including setup was 59s.
+[24 checks passed, none failed or skipped](https://github.com/mostafa-mammdouh/playwright-automation-framework/actions/runs/50327685989) on 2026-12-18 UTC. Job duration including setup was 76s.
 
-The authenticated checks use a fresh browser context. The test confirms the session survives a reload.
+Each browser runs eight tests. A guest adds three tops and reloads the cart to check the quantity and price. Another guest removes the last item and checks that it stays gone after a refresh.
 
 [CI report](report.html) · [Earlier local results](local-report.html) · [Screenshot](search.png) · [Workflow runs](https://github.com/mostafa-mammdouh/playwright-automation-framework/actions)
 

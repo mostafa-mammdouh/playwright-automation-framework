@@ -9,25 +9,31 @@ td:last-child,a{color:#7be4cc}table{width:100%;border-collapse:collapse}p{max-wi
 @media(max-width:560px){th,td{padding:10px 3px;font-size:13px}}
 </style></head><body><main>
 <p>Mostafa Mamdouh · GitHub Actions · 2026-12-18 UTC</p><h1>Guest and signed-in shopping with Playwright</h1>
-<p><b>18 passed · 0 failed · 0 skipped</b></p><p>Job duration including setup · 59s</p>
-<p>The authenticated checks use a fresh browser context. The test confirms the session survives a reload.</p><p><a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/actions/runs/50322581097">View workflow run</a> · <a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/tree/c45c6d3a2b5acd7c2a511aea123214d83e6aff88">Tested source</a></p>
+<p><b>24 passed · 0 failed · 0 skipped</b></p><p>Job duration including setup · 76s</p>
+<p>Each browser runs eight tests. A guest adds three tops and reloads the cart to check the quantity and price. Another guest removes the last item and checks that it stays gone after a refresh.</p><p><a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/actions/runs/50327685989">View workflow run</a> · <a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/tree/16bea67f786ecd6c6aa7a1224a4c57b696e5daa8">Tested source</a></p>
 <table><thead><tr><th>Check</th><th>Target</th><th>Time</th><th>Status</th></tr></thead><tbody>
-<tr><td>authenticated session survives reload</td><td>chromium</td><td>3.471s</td><td>passed</td></tr>
-<tr><td>authenticated session survives reload</td><td>firefox</td><td>5.315s</td><td>passed</td></tr>
-<tr><td>authenticated session survives reload</td><td>webkit</td><td>4.026s</td><td>passed</td></tr>
-<tr><td>product search</td><td>chromium</td><td>1.785s</td><td>passed</td></tr>
-<tr><td>product search</td><td>firefox</td><td>3.399s</td><td>passed</td></tr>
-<tr><td>product search</td><td>webkit</td><td>2.634s</td><td>passed</td></tr>
-<tr><td>guest checkout requires login</td><td>chromium</td><td>3.277s</td><td>passed</td></tr>
-<tr><td>guest checkout requires login</td><td>firefox</td><td>3.771s</td><td>passed</td></tr>
-<tr><td>guest checkout requires login</td><td>webkit</td><td>3.315s</td><td>passed</td></tr>
-<tr><td>invalid login</td><td>chromium</td><td>1.4s</td><td>passed</td></tr>
-<tr><td>invalid login</td><td>firefox</td><td>2.014s</td><td>passed</td></tr>
-<tr><td>invalid login</td><td>webkit</td><td>1.77s</td><td>passed</td></tr>
-<tr><td>required email</td><td>chromium</td><td>1.082s</td><td>passed</td></tr>
-<tr><td>required email</td><td>firefox</td><td>1.599s</td><td>passed</td></tr>
-<tr><td>required email</td><td>webkit</td><td>1.383s</td><td>passed</td></tr>
-<tr><td>catalog API</td><td>chromium</td><td>1.36s</td><td>passed</td></tr>
-<tr><td>catalog API</td><td>firefox</td><td>0.389s</td><td>passed</td></tr>
-<tr><td>catalog API</td><td>webkit</td><td>0.202s</td><td>passed</td></tr>
+<tr><td>authenticated session survives reload</td><td>chromium</td><td>4.627s</td><td>passed</td></tr>
+<tr><td>authenticated session survives reload</td><td>firefox</td><td>9.421s</td><td>passed</td></tr>
+<tr><td>authenticated session survives reload</td><td>webkit</td><td>10.123s</td><td>passed</td></tr>
+<tr><td>product search</td><td>chromium</td><td>2.728s</td><td>passed</td></tr>
+<tr><td>product search</td><td>firefox</td><td>4.51s</td><td>passed</td></tr>
+<tr><td>product search</td><td>webkit</td><td>4.516s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>chromium</td><td>2.983s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>firefox</td><td>6.39s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>webkit</td><td>5.818s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>chromium</td><td>1.883s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>firefox</td><td>2.894s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>webkit</td><td>2.154s</td><td>passed</td></tr>
+<tr><td>required email</td><td>chromium</td><td>1.303s</td><td>passed</td></tr>
+<tr><td>required email</td><td>firefox</td><td>2.029s</td><td>passed</td></tr>
+<tr><td>required email</td><td>webkit</td><td>2.124s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>chromium</td><td>0.531s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>firefox</td><td>1.163s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>webkit</td><td>0.568s</td><td>passed</td></tr>
+<tr><td>guest cart keeps quantity and total after reload</td><td>chromium</td><td>2.079s</td><td>passed</td></tr>
+<tr><td>guest cart keeps quantity and total after reload</td><td>firefox</td><td>7s</td><td>passed</td></tr>
+<tr><td>guest cart keeps quantity and total after reload</td><td>webkit</td><td>2.226s</td><td>passed</td></tr>
+<tr><td>removing the last item leaves the cart empty after reload</td><td>chromium</td><td>2.231s</td><td>passed</td></tr>
+<tr><td>removing the last item leaves the cart empty after reload</td><td>firefox</td><td>7.739s</td><td>passed</td></tr>
+<tr><td>removing the last item leaves the cart empty after reload</td><td>webkit</td><td>2.784s</td><td>passed</td></tr>
 </tbody></table></main></body></html>

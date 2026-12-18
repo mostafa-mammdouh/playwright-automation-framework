@@ -1,1 +1,33 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Playwright storefront</title><style>body{margin:5% auto;padding:0 5%;max-width:960px;font:17px/1.65 system-ui;color:#d8e7f6;background:#071626}h1,td:last-child{color:#64ebcf}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:12px;border-bottom:1px solid #345;overflow-wrap:anywhere}</style><main><h1>Playwright storefront</h1><p>2026-12-18 · 10 passed · 0 failed · 2 skipped · 23.91s</p><p>Chromium and WebKit · Product list API · Two account checks skipped</p><table><tr><th>Check</th><th>Evidence</th><th>Status</th></tr><tr><td>product search</td><td>chromium</td><td>pass</td></tr><tr><td>product search</td><td>webkit</td><td>pass</td></tr><tr><td>guest checkout requires login</td><td>chromium</td><td>pass</td></tr><tr><td>guest checkout requires login</td><td>webkit</td><td>pass</td></tr><tr><td>invalid login</td><td>chromium</td><td>pass</td></tr><tr><td>invalid login</td><td>webkit</td><td>pass</td></tr><tr><td>required email</td><td>chromium</td><td>pass</td></tr><tr><td>required email</td><td>webkit</td><td>pass</td></tr><tr><td>catalog API</td><td>chromium</td><td>pass</td></tr><tr><td>catalog API</td><td>webkit</td><td>pass</td></tr><tr><td>authenticated session survives reload</td><td>chromium</td><td>skip</td></tr><tr><td>authenticated session survives reload</td><td>webkit</td><td>skip</td></tr></table></main></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guest and signed-in shopping with Playwright | Test report</title>
+<style>
+body{max-width:960px;margin:4% auto;padding:0 5%;font:16px/1.6 system-ui;color:#e6edf3;background:#091824}
+h1{font:normal clamp(30px,5vw,48px)/1.1 Georgia,serif}
+th,td{padding:12px 8px;border-bottom:1px solid #2b404d;text-align:left;overflow-wrap:anywhere}
+td:last-child,a{color:#7be4cc}table{width:100%;border-collapse:collapse}p{max-width:75ch}a{text-underline-offset:4px}
+@media(max-width:560px){th,td{padding:10px 3px;font-size:13px}}
+</style></head><body><main>
+<p>Mostafa Mamdouh · GitHub Actions · 2026-12-18 UTC</p><h1>Guest and signed-in shopping with Playwright</h1>
+<p><b>18 passed · 0 failed · 0 skipped</b></p><p>Job duration including setup · 59s</p>
+<p>The authenticated checks use a fresh browser context. The test confirms the session survives a reload.</p><p><a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/actions/runs/50322581097">View workflow run</a> · <a href="https://github.com/mostafa-mammdouh/playwright-automation-framework/tree/c45c6d3a2b5acd7c2a511aea123214d83e6aff88">Tested source</a></p>
+<table><thead><tr><th>Check</th><th>Target</th><th>Time</th><th>Status</th></tr></thead><tbody>
+<tr><td>authenticated session survives reload</td><td>chromium</td><td>3.471s</td><td>passed</td></tr>
+<tr><td>authenticated session survives reload</td><td>firefox</td><td>5.315s</td><td>passed</td></tr>
+<tr><td>authenticated session survives reload</td><td>webkit</td><td>4.026s</td><td>passed</td></tr>
+<tr><td>product search</td><td>chromium</td><td>1.785s</td><td>passed</td></tr>
+<tr><td>product search</td><td>firefox</td><td>3.399s</td><td>passed</td></tr>
+<tr><td>product search</td><td>webkit</td><td>2.634s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>chromium</td><td>3.277s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>firefox</td><td>3.771s</td><td>passed</td></tr>
+<tr><td>guest checkout requires login</td><td>webkit</td><td>3.315s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>chromium</td><td>1.4s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>firefox</td><td>2.014s</td><td>passed</td></tr>
+<tr><td>invalid login</td><td>webkit</td><td>1.77s</td><td>passed</td></tr>
+<tr><td>required email</td><td>chromium</td><td>1.082s</td><td>passed</td></tr>
+<tr><td>required email</td><td>firefox</td><td>1.599s</td><td>passed</td></tr>
+<tr><td>required email</td><td>webkit</td><td>1.383s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>chromium</td><td>1.36s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>firefox</td><td>0.389s</td><td>passed</td></tr>
+<tr><td>catalog API</td><td>webkit</td><td>0.202s</td><td>passed</td></tr>
+</tbody></table></main></body></html>
